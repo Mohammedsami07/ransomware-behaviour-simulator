@@ -1,0 +1,346 @@
+{
+  "simulation_title": "Ransomware Behaviour Simulation",
+  "analyst": "Mohammed Sami Amanullah",
+  "purpose": "Educational \u2014 MSc Cybersecurity Risk Management",
+  "generated_at": "2026-05-03T20:46:42.484659",
+  "disclaimer": "SIMULATION ONLY. No files were encrypted or harmed.",
+  "total_actions_logged": 42,
+  "simulation_log": [
+    {
+      "timestamp": "2026-05-03 20:46:35",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".docx",
+      "status": "SIMULATED",
+      "details": "Found 21 files (366 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:35",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".xlsx",
+      "status": "SIMULATED",
+      "details": "Found 44 files (329 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:35",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".pdf",
+      "status": "SIMULATED",
+      "details": "Found 6 files (6 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:35",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".jpg",
+      "status": "SIMULATED",
+      "details": "Found 32 files (12 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:35",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".png",
+      "status": "SIMULATED",
+      "details": "Found 32 files (16 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:36",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".mp4",
+      "status": "SIMULATED",
+      "details": "Found 42 files (381 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:36",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".zip",
+      "status": "SIMULATED",
+      "details": "Found 22 files (258 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:36",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".sql",
+      "status": "SIMULATED",
+      "details": "Found 40 files (7 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:36",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".py",
+      "status": "SIMULATED",
+      "details": "Found 5 files (97 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:36",
+      "phase": "Reconnaissance",
+      "action": "File Scan",
+      "target": ".txt",
+      "status": "SIMULATED",
+      "details": "Found 13 files (199 MB)"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:36",
+      "phase": "Reconnaissance",
+      "action": "System Scan",
+      "target": "Full System",
+      "status": "SIMULATED",
+      "details": "Total: 257 files, 1671 MB"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:37",
+      "phase": "C2 Communication",
+      "action": "DNS Lookup",
+      "target": "malicious-c2-server.onion",
+      "status": "SIMULATED",
+      "details": "Resolving C2 domain via TOR"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:37",
+      "phase": "C2 Communication",
+      "action": "Key Request",
+      "target": "192.168.x.x (SIMULATED)",
+      "status": "SIMULATED",
+      "details": "Requesting encryption key from C2"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:37",
+      "phase": "C2 Communication",
+      "action": "Key Received",
+      "target": "AES-256 Key (SIMULATED)",
+      "status": "SIMULATED",
+      "details": "Symmetric key received for encryption"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:37",
+      "phase": "C2 Communication",
+      "action": "Beacon",
+      "target": "C2 Server (SIMULATED)",
+      "status": "SIMULATED",
+      "details": "Sending system fingerprint to attacker"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:37",
+      "phase": "C2 Communication",
+      "action": "Confirmation",
+      "target": "C2 Server (SIMULATED)",
+      "status": "SIMULATED",
+      "details": "C2 confirmed \u2014 attack authorised"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:38",
+      "phase": "C2 Communication",
+      "action": "Key Generation",
+      "target": "Encryption Module",
+      "status": "SIMULATED",
+      "details": "Key hash: c4c1406343e487ddcbb62654d76cc4e4"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:38",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "21 .docx files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .docx.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:38",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "44 .xlsx files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .xlsx.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:38",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "6 .pdf files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .pdf.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:38",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "32 .jpg files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .jpg.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:38",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "32 .png files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .png.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:39",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "42 .mp4 files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .mp4.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:39",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "22 .zip files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .zip.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:39",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "40 .sql files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .sql.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:39",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "5 .py files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .py.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:39",
+      "phase": "Encryption",
+      "action": "File Encryption",
+      "target": "13 .txt files",
+      "status": "SIMULATED \u2014 NO ACTUAL ENCRYPTION",
+      "details": "Would rename to .txt.locked"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:39",
+      "phase": "Encryption",
+      "action": "Encryption Complete",
+      "target": "257 files",
+      "status": "SIMULATED",
+      "details": "AES-256 + RSA would be used in real attack"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:40",
+      "phase": "Persistence",
+      "action": "Registry Run Key",
+      "target": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "status": "SIMULATED",
+      "details": "Would add malware to startup"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:40",
+      "phase": "Persistence",
+      "action": "Scheduled Task",
+      "target": "Windows Task Scheduler",
+      "status": "SIMULATED",
+      "details": "Would create task to run every 30 mins"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:40",
+      "phase": "Persistence",
+      "action": "Shadow Copy Deletion",
+      "target": "vssadmin delete shadows /all /quiet",
+      "status": "SIMULATED",
+      "details": "Would delete volume shadow copies to prevent recovery"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:40",
+      "phase": "Persistence",
+      "action": "Backup Deletion",
+      "target": "wbadmin delete catalog -quiet",
+      "status": "SIMULATED",
+      "details": "Would delete Windows backup catalog"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:40",
+      "phase": "Persistence",
+      "action": "Firewall Rule",
+      "target": "netsh advfirewall",
+      "status": "SIMULATED",
+      "details": "Would add firewall exception for C2 communication"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:41",
+      "phase": "Ransom Note",
+      "action": "Note Creation",
+      "target": "SIMULATED_RANSOM_NOTE.txt",
+      "status": "SIMULATED",
+      "details": "Ransom note would appear on all drives"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:41",
+      "phase": "Detection",
+      "action": "IOC",
+      "target": "Unusual outbound DNS requests to .onion domains",
+      "status": "DEFENSIVE",
+      "details": "Blue team detection indicator"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:41",
+      "phase": "Detection",
+      "action": "IOC",
+      "target": "Large data transfer to unknown external IP",
+      "status": "DEFENSIVE",
+      "details": "Blue team detection indicator"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:41",
+      "phase": "Detection",
+      "action": "IOC",
+      "target": "Mass file rename events in short time period",
+      "status": "DEFENSIVE",
+      "details": "Blue team detection indicator"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:41",
+      "phase": "Detection",
+      "action": "IOC",
+      "target": "vssadmin or wbadmin commands executed",
+      "status": "DEFENSIVE",
+      "details": "Blue team detection indicator"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:42",
+      "phase": "Detection",
+      "action": "IOC",
+      "target": "New Registry Run keys created",
+      "status": "DEFENSIVE",
+      "details": "Blue team detection indicator"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:42",
+      "phase": "Detection",
+      "action": "IOC",
+      "target": "Encrypted traffic to unusual ports",
+      "status": "DEFENSIVE",
+      "details": "Blue team detection indicator"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:42",
+      "phase": "Detection",
+      "action": "IOC",
+      "target": "Scheduled tasks created by non-admin users",
+      "status": "DEFENSIVE",
+      "details": "Blue team detection indicator"
+    },
+    {
+      "timestamp": "2026-05-03 20:46:42",
+      "phase": "Detection",
+      "action": "IOC",
+      "target": "High CPU/disk usage across many processes",
+      "status": "DEFENSIVE",
+      "details": "Blue team detection indicator"
+    }
+  ]
+}
